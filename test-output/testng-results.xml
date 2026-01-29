@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-29T17:50:51 IST" name="Default suite" finished-at="2026-01-29T17:52:24 IST" duration-ms="93881">
+    <groups>
+    </groups>
+    <test started-at="2026-01-29T17:50:51 IST" name="Default test" finished-at="2026-01-29T17:52:24 IST" duration-ms="93881">
+      <class name="com.quizapp.tests.QuizApplicationTest">
+        <test-method is-config="true" signature="setupClass()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:50:51 IST" name="setupClass" finished-at="2026-01-29T17:50:51 IST" duration-ms="667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupClass -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:50:51 IST" name="setup" finished-at="2026-01-29T17:50:55 IST" duration-ms="4145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLandingPageLoad()[pri:1, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:50:55 IST" name="testLandingPageLoad" description="Verify Landing Page Load" finished-at="2026-01-29T17:50:58 IST" duration-ms="2470" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLandingPageLoad -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:50:58 IST" name="tearDown" finished-at="2026-01-29T17:50:58 IST" duration-ms="445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:50:58 IST" name="setup" finished-at="2026-01-29T17:50:59 IST" duration-ms="1092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testStartQuiz()[pri:2, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:50:59 IST" name="testStartQuiz" description="Start Quiz and Verify First Question" finished-at="2026-01-29T17:51:03 IST" duration-ms="4066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStartQuiz -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:03 IST" name="tearDown" finished-at="2026-01-29T17:51:04 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:04 IST" name="setup" finished-at="2026-01-29T17:51:05 IST" duration-ms="1100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAnswerQuestionsAndSubmit()[pri:3, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:05 IST" name="testAnswerQuestionsAndSubmit" description="Answer All Questions and Submit Quiz" finished-at="2026-01-29T17:51:31 IST" duration-ms="26125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAnswerQuestionsAndSubmit -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:31 IST" name="tearDown" finished-at="2026-01-29T17:51:32 IST" duration-ms="664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:32 IST" name="setup" finished-at="2026-01-29T17:51:33 IST" duration-ms="1409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testVerifyResults()[pri:4, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:33 IST" name="testVerifyResults" description="Verify Quiz Results" finished-at="2026-01-29T17:51:54 IST" duration-ms="20972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerifyResults -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:54 IST" name="tearDown" finished-at="2026-01-29T17:51:55 IST" duration-ms="500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:55 IST" name="setup" finished-at="2026-01-29T17:51:56 IST" duration-ms="1056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCompleteQuizFlow()[pri:5, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:51:56 IST" name="testCompleteQuizFlow" description="Test Complete Quiz Flow - End to End" finished-at="2026-01-29T17:52:23 IST" duration-ms="27594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompleteQuizFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:52:23 IST" name="tearDown" finished-at="2026-01-29T17:52:24 IST" duration-ms="472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.quizapp.tests.QuizApplicationTest@5b7a5baa]" started-at="2026-01-29T17:52:24 IST" name="tearDownClass" finished-at="2026-01-29T17:52:24 IST" duration-ms="595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.quizapp.tests.QuizApplicationTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

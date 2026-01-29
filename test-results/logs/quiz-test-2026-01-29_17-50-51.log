@@ -1,0 +1,142 @@
+Jan 29, 2026 5:50:55 PM com.quizapp.tests.QuizApplicationTest setup
+INFO: Browser initialized successfully
+Jan 29, 2026 5:50:55 PM com.quizapp.tests.QuizApplicationTest testLandingPageLoad
+INFO: Starting test: Landing Page Load
+Jan 29, 2026 5:50:57 PM com.quizapp.tests.QuizApplicationTest testLandingPageLoad
+INFO: Navigated to URL: file:///C:/Users/hp/OneDrive/Desktop/AutomationFT/QuizApp/index.html
+Jan 29, 2026 5:50:57 PM com.quizapp.tests.QuizApplicationTest testLandingPageLoad
+INFO: Current URL: file:///C:/Users/hp/OneDrive/Desktop/AutomationFT/QuizApp/index.html
+Jan 29, 2026 5:50:57 PM com.quizapp.tests.QuizApplicationTest testLandingPageLoad
+INFO: Page Title: Dynamic Quiz Application
+Jan 29, 2026 5:50:58 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\01_LandingPage_2026-01-29_17-50-58.png
+Jan 29, 2026 5:50:58 PM com.quizapp.tests.QuizApplicationTest testLandingPageLoad
+INFO: Landing page test passed
+Jan 29, 2026 5:50:58 PM com.quizapp.tests.QuizApplicationTest tearDown
+INFO: Browser closed
+Jan 29, 2026 5:50:59 PM com.quizapp.tests.QuizApplicationTest setup
+INFO: Browser initialized successfully
+Jan 29, 2026 5:50:59 PM com.quizapp.tests.QuizApplicationTest testStartQuiz
+INFO: Starting test: Start Quiz
+Jan 29, 2026 5:51:01 PM com.quizapp.tests.QuizApplicationTest testStartQuiz
+INFO: Selected difficulty level: Easy
+Jan 29, 2026 5:51:02 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\02_DifficultySelected_2026-01-29_17-51-02.png
+Jan 29, 2026 5:51:02 PM com.quizapp.tests.QuizApplicationTest testStartQuiz
+INFO: Clicked Start Quiz button
+Jan 29, 2026 5:51:03 PM com.quizapp.tests.QuizApplicationTest testStartQuiz
+INFO: First question displayed: What is the extension of Java source files?
+Jan 29, 2026 5:51:03 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\03_FirstQuestion_2026-01-29_17-51-03.png
+Jan 29, 2026 5:51:03 PM com.quizapp.tests.QuizApplicationTest testStartQuiz
+INFO: Start quiz test passed
+Jan 29, 2026 5:51:04 PM com.quizapp.tests.QuizApplicationTest tearDown
+INFO: Browser closed
+Jan 29, 2026 5:51:05 PM com.quizapp.tests.QuizApplicationTest setup
+INFO: Browser initialized successfully
+Jan 29, 2026 5:51:05 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Starting test: Answer Questions
+Jan 29, 2026 5:51:08 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 1: What is the extension of Java source files?
+Jan 29, 2026 5:51:09 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: .java
+Jan 29, 2026 5:51:10 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_01_Answered_2026-01-29_17-51-10.png
+Jan 29, 2026 5:51:11 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 2: Which keyword is used to create a class in Java?
+Jan 29, 2026 5:51:11 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: class
+Jan 29, 2026 5:51:12 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_02_Answered_2026-01-29_17-51-12.png
+Jan 29, 2026 5:51:13 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 3: What is the default value of a boolean variable in Java?
+Jan 29, 2026 5:51:13 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: false
+Jan 29, 2026 5:51:14 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_03_Answered_2026-01-29_17-51-14.png
+Jan 29, 2026 5:51:15 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 4: Which method is the entry point of a Java program?
+Jan 29, 2026 5:51:16 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: main()
+Jan 29, 2026 5:51:16 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_04_Answered_2026-01-29_17-51-16.png
+Jan 29, 2026 5:51:17 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 5: What is the size of int data type in Java?
+Jan 29, 2026 5:51:18 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: 3 bits
+Jan 29, 2026 5:51:18 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_05_Answered_2026-01-29_17-51-18.png
+Jan 29, 2026 5:51:19 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 6: Which package is imported by default in Java?
+Jan 29, 2026 5:51:20 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: java.lang
+Jan 29, 2026 5:51:20 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_06_Answered_2026-01-29_17-51-20.png
+Jan 29, 2026 5:51:21 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 7: What is used to print output in Java?
+Jan 29, 2026 5:51:22 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: System.out.println()
+Jan 29, 2026 5:51:22 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_07_Answered_2026-01-29_17-51-22.png
+Jan 29, 2026 5:51:23 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 8: Which symbol is used for single-line comments in Java?
+Jan 29, 2026 5:51:24 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: //
+Jan 29, 2026 5:51:24 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_08_Answered_2026-01-29_17-51-24.png
+Jan 29, 2026 5:51:25 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 9: What does JVM stand for?
+Jan 29, 2026 5:51:26 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: Java Virtual Machine
+Jan 29, 2026 5:51:27 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_09_Answered_2026-01-29_17-51-27.png
+Jan 29, 2026 5:51:28 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answering question 10: Which keyword is used to inherit a class in Java?
+Jan 29, 2026 5:51:28 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Selected answer: extends
+Jan 29, 2026 5:51:29 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\04_Question_10_Answered_2026-01-29_17-51-29.png
+Jan 29, 2026 5:51:30 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\05_BeforeSubmit_2026-01-29_17-51-30.png
+Jan 29, 2026 5:51:31 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Clicked Submit button
+Jan 29, 2026 5:51:31 PM com.quizapp.tests.QuizApplicationTest testAnswerQuestionsAndSubmit
+INFO: Answer questions test passed
+Jan 29, 2026 5:51:32 PM com.quizapp.tests.QuizApplicationTest tearDown
+INFO: Browser closed
+Jan 29, 2026 5:51:33 PM com.quizapp.tests.QuizApplicationTest setup
+INFO: Browser initialized successfully
+Jan 29, 2026 5:51:33 PM com.quizapp.tests.QuizApplicationTest testVerifyResults
+INFO: Starting test: Verify Results
+Jan 29, 2026 5:51:54 PM com.quizapp.tests.QuizApplicationTest testVerifyResults
+INFO: Score displayed: 100%
+Jan 29, 2026 5:51:54 PM com.quizapp.tests.QuizApplicationTest testVerifyResults
+INFO: Correct answers: 10
+Jan 29, 2026 5:51:54 PM com.quizapp.tests.QuizApplicationTest testVerifyResults
+INFO: Incorrect answers: 0
+Jan 29, 2026 5:51:54 PM com.quizapp.tests.QuizApplicationTest testVerifyResults
+INFO: Total time: 10s
+Jan 29, 2026 5:51:54 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\06_ResultsPage_2026-01-29_17-51-54.png
+Jan 29, 2026 5:51:54 PM com.quizapp.tests.QuizApplicationTest testVerifyResults
+INFO: Verify results test passed with score: 100%
+Jan 29, 2026 5:51:55 PM com.quizapp.tests.QuizApplicationTest tearDown
+INFO: Browser closed
+Jan 29, 2026 5:51:56 PM com.quizapp.tests.QuizApplicationTest setup
+INFO: Browser initialized successfully
+Jan 29, 2026 5:51:56 PM com.quizapp.tests.QuizApplicationTest testCompleteQuizFlow
+INFO: Starting test: Complete Quiz Flow
+Jan 29, 2026 5:51:58 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\07_Flow_Step1_Landing_2026-01-29_17-51-58.png
+Jan 29, 2026 5:51:59 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\07_Flow_Step2_Difficulty_2026-01-29_17-51-59.png
+Jan 29, 2026 5:52:04 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\07_Flow_Step3_QuizStart_2026-01-29_17-52-02.png
+Jan 29, 2026 5:52:20 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\07_Flow_Step4_AllAnswered_2026-01-29_17-52-20.png
+Jan 29, 2026 5:52:23 PM com.quizapp.tests.QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: C:\Users\hp\OneDrive\Desktop\JavaEclipse\quiz-automation\test-results\screenshots\07_Flow_Step6_FinalResults_2026-01-29_17-52-23.png
+Jan 29, 2026 5:52:23 PM com.quizapp.tests.QuizApplicationTest testCompleteQuizFlow
+INFO: Complete quiz flow test passed with score: 100%
+Jan 29, 2026 5:52:24 PM com.quizapp.tests.QuizApplicationTest tearDown
+INFO: Browser closed

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Quiz Application Test Suite" verbose="1">
+
+    <test name="Quiz Automation Tests">
+        <classes>
+            <class name="com.quizapp.tests.QuizApplicationTest">
+                <methods>
+                    <include name="testLandingPageLoad"/>
+                    <include name="testStartQuiz"/>
+                    <include name="testAnswerQuestionsAndSubmit"/>
+                    <include name="testVerifyResults"/>
+                    <include name="testCompleteQuizFlow"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
